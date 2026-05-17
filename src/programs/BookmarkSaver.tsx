@@ -8,7 +8,6 @@ interface BookmarkSaverTypes {
 }[]
 
 const BookmarkSaver = () => {
-    // logic ပိုင်းအတွက် state လေးပါ တစ်ခါတည်း နမူနာ ထည့်ပေးထားတယ်
     const [bookmarks, setBookmarks] = useState<BookmarkSaverTypes[]>(() => {
         const savedBookmarks = localStorage.getItem("bookmarks");
         return savedBookmarks ? JSON.parse(savedBookmarks) : [];
